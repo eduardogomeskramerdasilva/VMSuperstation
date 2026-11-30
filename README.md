@@ -14,7 +14,7 @@ A QEMU-based virtual machine emulator and virtualizer for Android devices, comin
 
 Emulates a full virtual machine on Android, allowing installation and execution of guest operating systems inside the app
 
-QubeVM currently supports **QEMU 11.1.3 and 7.2.22**, compiled natively for Android as a `.so` library without relying on third-party wrappers
+The VM Superstation app currently supports **QEMU 11.1.3 and 7.2.22**, compiled natively for Android as a `.so` library without relying on third-party wrappers
 
 ## Requirements
 
@@ -34,7 +34,7 @@ Guest architectures: x86, ARM, PowerPC, SPARC, m68k, hppa
 Host architectures: ARM64 and x86_64
 
 ### Acceleration
-QubeVM offers different ways to run your virtual machine depending on your device:
+The app offers different ways to run your virtual machine depending on your device:
 
 | Mode | Status |
 |------|--------|
