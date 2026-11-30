@@ -2,9 +2,9 @@
   <img src="assets/qube.png" alt="QubeVM" width="140"/>
 </p>
 
-<h1 align="center">QubeVM</h1>
+<h1 align="center">VM Superstation</h1>
 
-A QEMU-based virtual machine emulator and virtualizer for Android devices
+A QEMU-based virtual machine emulator and virtualizer for Android devices, coming soon...
 
 <p align="center">
   <a href="https://discord.gg/dZbQeakC6Y"><img src="https://img.shields.io/badge/Discord-5865F2?logo=discord&logoColor=ffffff&style=flat" alt="Discord"></a>
@@ -73,7 +73,7 @@ See [COPYING](COPYING) for more details
 
 ## Credits
 
-QubeVM is a forked and improved version of the [Limbo PC Emulator](https://github.com/limboemu/limbo), however it depends on these projects too:
+VM Superstation is a forked and improved version of the [Limbo PC Emulator](https://github.com/limboemu/limbo), however it depends on these projects too:
 
 - [qemu](https://github.com/qemu/qemu)
 - [glib](https://gitlab.gnome.org/GNOME/glib.git)
@@ -83,5 +83,5 @@ QubeVM is a forked and improved version of the [Limbo PC Emulator](https://githu
 - [libffi](https://github.com/libffi/libffi)
 - [libslirp](https://gitlab.freedesktop.org/slirp/libslirp)
 
-QubeVM also includes code from:
+This app also includes code from:
 - [avnc](https://github.com/gujjwal00/avnc) Ported virtual keys code
